@@ -1,0 +1,28 @@
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\bin\Debug\net8.0\RewardsAndRecognitionRepository.deps.json
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\bin\Debug\net8.0\RewardsAndRecognitionRepository.runtimeconfig.json
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\bin\Debug\net8.0\RewardsAndRecognitionRepository.dll
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\bin\Debug\net8.0\RewardsAndRecognitionRepository.pdb
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.csproj.AssemblyReference.cache
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.AssemblyInfoInputs.cache
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.AssemblyInfo.cs
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.csproj.CoreCompileInputs.cache
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.dll
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\refint\RewardsAndRecognitionRepository.dll
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.pdb
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.genruntimeconfig.cache
+C:\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\ref\RewardsAndRecognitionRepository.dll
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\bin\Debug\net8.0\RewardsAndRecognitionRepository.deps.json
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\bin\Debug\net8.0\RewardsAndRecognitionRepository.runtimeconfig.json
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\bin\Debug\net8.0\RewardsAndRecognitionRepository.dll
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\bin\Debug\net8.0\RewardsAndRecognitionRepository.pdb
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.csproj.AssemblyReference.cache
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.AssemblyInfoInputs.cache
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.AssemblyInfo.cs
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.csproj.CoreCompileInputs.cache
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.dll
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\refint\RewardsAndRecognitionRepository.dll
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.pdb
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\RewardsAndRecognitionRepository.genruntimeconfig.cache
+C:\Users\PK018426\OneDrive - Zelis Healthcare\Desktop\RNR_RewardsAndRecognition\RewardsAndRecognitionRepository\obj\Debug\net8.0\ref\RewardsAndRecognitionRepository.dll
